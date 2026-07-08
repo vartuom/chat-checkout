@@ -1,0 +1,122 @@
+.page {
+  --background: #fafafa;
+  --surface: #fff;
+  --text-primary: #000;
+  --text-secondary: #666;
+  --border: #ebebeb;
+  --input-bg: #f5f5f5;
+
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  font-family: var(--font-geist-sans);
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  gap: 24px;
+}
+
+.messages {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 320px;
+}
+
+.placeholder {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  text-align: center;
+}
+
+.inputArea {
+  display: flex;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--input-bg);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--text-secondary);
+}
+
+.input:focus {
+  border-color: var(--text-secondary);
+}
+
+.sendButton {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background-color: var(--text-primary);
+  color: var(--background);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+@media (prefers-color-scheme: dark) {
+  .page {
+    --background: #0a0a0a;
+    --surface: #111;
+    --text-primary: #ededed;
+    --text-secondary: #999;
+    --border: #222;
+    --input-bg: #1a1a1a;
+  }
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 16px;
+  }
+
+  .header {
+    padding: 12px 16px;
+  }
+}
