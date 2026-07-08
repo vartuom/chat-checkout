@@ -1,10 +1,9 @@
 .page {
-  --background: #fafafa;
+  --background: #f8fafc;
   --surface: #fff;
-  --text-primary: #000;
-  --text-secondary: #666;
-  --border: #ebebeb;
-  --input-bg: #f5f5f5;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --border: #e2e8f0;
 
   display: flex;
   min-height: 100vh;
@@ -29,91 +28,50 @@
   letter-spacing: -0.02em;
 }
 
+.restartButton {
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+  white-space: nowrap;
+}
+
+.restartButton:hover {
+  color: var(--text-primary);
+  border-color: var(--text-secondary);
+  background: var(--background);
+}
+
 .main {
   display: flex;
   flex: 1;
   flex-direction: column;
   width: 100%;
-  max-width: 720px;
+  max-width: 640px;
   margin: 0 auto;
-  padding: 24px;
-  gap: 24px;
-}
-
-.messages {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  gap: 16px;
-  min-height: 320px;
-}
-
-.placeholder {
-  display: flex;
-  flex: 1;
-  align-items: center;
-  justify-content: center;
-  padding: 48px 24px;
-  border: 1px dashed var(--border);
-  border-radius: 12px;
-  color: var(--text-secondary);
-  font-size: 15px;
-  text-align: center;
-}
-
-.inputArea {
-  display: flex;
-  gap: 12px;
-  padding-top: 8px;
-}
-
-.input {
-  flex: 1;
-  padding: 12px 16px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background-color: var(--input-bg);
-  color: var(--text-primary);
-  font-family: inherit;
-  font-size: 15px;
-  outline: none;
-}
-
-.input::placeholder {
-  color: var(--text-secondary);
-}
-
-.input:focus {
-  border-color: var(--text-secondary);
-}
-
-.sendButton {
-  padding: 12px 20px;
-  border: none;
-  border-radius: 12px;
-  background-color: var(--text-primary);
-  color: var(--background);
-  font-family: inherit;
-  font-size: 15px;
-  font-weight: 500;
-  cursor: not-allowed;
-  opacity: 0.5;
+  padding: 20px 16px;
+  min-height: 0;
 }
 
 @media (prefers-color-scheme: dark) {
   .page {
-    --background: #0a0a0a;
-    --surface: #111;
-    --text-primary: #ededed;
-    --text-secondary: #999;
-    --border: #222;
-    --input-bg: #1a1a1a;
+    --background: #0f172a;
+    --surface: #1e293b;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --border: #334155;
   }
 }
 
 @media (max-width: 600px) {
   .main {
-    padding: 16px;
+    padding: 12px;
   }
 
   .header {

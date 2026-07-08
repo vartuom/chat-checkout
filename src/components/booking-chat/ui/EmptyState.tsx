@@ -1,0 +1,9 @@
+import styles from "../BookingChat.module.css";
+
+interface EmptyStateProps {
+  message: string;
+}
+
+export function EmptyState({ message }: EmptyStateProps) {
+  return <p className={styles.emptyState}>{message}</p>;
+}
